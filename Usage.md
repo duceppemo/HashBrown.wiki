@@ -33,12 +33,12 @@ Give long reads (`-l`), short reads (`-s`), or both; the pipeline follows the in
 | `--size` | auto | genome size for Flye; also caps the filtered reads at the best 100x |
 | `--min-size` | Shasta 3000 / Flye auto | minimum read length (Shasta) or minimum overlap (Flye) |
 | `--long-polisher` | `medaka` | `medaka` or `none` |
-| `--model` | `r1041_e82_400bps_sup_g615` | Medaka model; `--list-models` prints the available ones |
+| `--model` | `r1041_e82_400bps_bacterial_methylation` | Medaka model. The default is ONT's bacterial model (R10.4.1, basecaller-independent), the [benchmark](Validation) winner; `--list-models` prints the alternatives |
 | `--short-polisher` | `polypolish+pypolca` | `polypolish+pypolca`, `polypolish`, `pypolca` or `none`, applied in order |
 | `--ion-torrent` | off | the short reads are Ion Torrent data (SPAdes only) |
 | `-t, --threads` | all | total threads |
 | `-p, --parallel` | 2 | samples processed at once (each gets `threads / parallel`) |
-| `-m, --memory` | 85% of RAM | memory in GB (SKESA, SPAdes, Qualimap) |
+| `-m, --memory` | 85% of RAM | memory in GB (SKESA, SPAdes) |
 
 Pick the Medaka model that matches your flowcell and basecaller: `hashbrown --list-models`.
 
